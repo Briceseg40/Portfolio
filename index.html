@@ -3,143 +3,219 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brice Séguret</title>
+<title>Brice Séguret · Développeur web à Anglet</title>
 <meta name="description" content="Brice Séguret, étudiant en 3e année de BUT Informatique à Bayonne, cherche un stage en développement web.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
 <div class="dot" aria-hidden="true"></div>
-<figure class="peek" aria-hidden="true"><img alt=""></figure>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span>Étudiant en 3e année de BUT Informatique, je cherche mon stage pour 2027</span>
+    <a href="CV_Brice_Seguret.pdf" download>Télécharger mon CV</a>
+  </div>
+</div>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a href="#" class="brand">
+      <span class="mark">B</span>
+      <span>
+        <strong>Brice Séguret</strong>
+        <small>Développeur web à Anglet</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#ecrire" class="btn btn-blue">M'écrire</a>
+    </nav>
+  </div>
+</header>
 
 <main>
 
-  <p class="hello">
-    Je m'appelle Brice. Je suis en 3e année de BUT Informatique à Bayonne et je cherche un stage.
-    Je fais des <a href="#projets">sites et des applis</a>, parfois pour de vrai, parfois pour des entreprises que j'invente.
-    Mon <a href="CV_Brice_Seguret.pdf" download>CV</a> est ici, mon <a href="#ecrire">mail</a> tout en bas.
-  </p>
-
-  <section id="projets" class="block">
-    <p class="side">Ce que j'ai fait</p>
-
-    <ol class="index">
-      <li>
-        <a href="https://odo-40.vercel.app/" target="_blank" rel="noopener" data-img="img/odo40.webp">
-          <span class="n">01</span>
-          <span class="t">ODO40</span>
-          <span class="d">Le site d'une asso landaise qui protégeait les libellules. Livré en 2023, refait cette année.</span>
-          <span class="y">2023 / 2026</span>
-        </a>
-        <img class="mob" src="img/odo40.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://github.com/Briceseg40/AgendSup" target="_blank" rel="noopener" data-img="img/agendsup.webp">
-          <span class="n">02</span>
-          <span class="t">AgendSup</span>
-          <span class="d">L'agenda partagé d'une promo, fait à plusieurs à l'IUT. J'ai dessiné la mascotte et une bonne partie des écrans.</span>
-          <span class="y">2025</span>
-        </a>
-        <img class="mob" src="img/agendsup.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <div class="row" data-img="img/greenfrigo.webp">
-          <span class="n">03</span>
-          <span class="t">GreenFrigo</span>
-          <span class="d">Mon appli Android pour arrêter de jeter ce qu'on oublie au fond du frigo. Pensée pour la coloc.</span>
-          <span class="y">2026</span>
-        </div>
-        <img class="mob" src="img/greenfrigo.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://institutionnel-habia.vercel.app/" target="_blank" rel="noopener" data-img="img/habia.webp">
-          <span class="n">04</span>
-          <span class="t">Habia</span>
-          <span class="d">Une asso médico-sociale à Bayonne. Celle-là je l'ai voulue claire avant tout, pour que tout le monde s'y retrouve.</span>
-          <span class="y">2026</span>
-        </a>
-        <img class="mob" src="img/habia.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://demo-hegoaize.vercel.app/" target="_blank" rel="noopener" data-img="img/hegoaize.webp">
-          <span class="n">05</span>
-          <span class="t">Hegoaize</span>
-          <span class="d">Une école de surf à Anglet, avec la réservation des cours.</span>
-          <span class="y">2026</span>
-        </a>
-        <img class="mob" src="img/hegoaize.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://demo-itsaslur.vercel.app/" target="_blank" rel="noopener" data-img="img/itsaslur.webp">
-          <span class="n">06</span>
-          <span class="t">Itsaslur</span>
-          <span class="d">Un plombier de la côte. Jaune et en gros, comme un panneau de chantier.</span>
-          <span class="y">2026</span>
-        </a>
-        <img class="mob" src="img/itsaslur.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://demo-ardoa.vercel.app/" target="_blank" rel="noopener" data-img="img/ardoa.webp">
-          <span class="n">07</span>
-          <span class="t">Ardoa</span>
-          <span class="d">Une cave à manger à Biarritz, mise en page comme un magazine.</span>
-          <span class="y">2026</span>
-        </a>
-        <img class="mob" src="img/ardoa.webp" alt="" loading="lazy">
-      </li>
-      <li>
-        <a href="https://www.figma.com/design/YNKnvwiC6Z8WOJLiOtJHFw/La-petite-s%C5%93ur?node-id=0-1&amp;t=FH99whX1tEAifvXW-1" target="_blank" rel="noopener">
-          <span class="n">08</span>
-          <span class="t">La Petite Sœur</span>
-          <span class="d">Mon premier stage. Une dizaine de maquettes Figma pour une structure médico-sociale.</span>
-          <span class="y">2023</span>
-        </a>
-      </li>
-    </ol>
-
-    <p class="note">Hegoaize, Itsaslur, Ardoa et Habia n'existent pas. Je les ai inventées pour m'entraîner sur des besoins qu'on trouve vraiment au Pays basque. Le reste traîne sur mon <a href="https://github.com/Briceseg40?tab=repositories" target="_blank" rel="noopener">GitHub</a>, y compris des trucs pas très beaux.</p>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="kicker">Développeur web, Anglet et Pays basque</p>
+      <h1>Des sites qui <em>ressemblent</em> à ceux qui les portent.</h1>
+      <p class="hero-p">Je suis en 3e année de BUT Informatique à l'IUT de Bayonne. Un plombier ne parle pas comme une asso médico-sociale, alors je pars de ce qu'ils sont avant même d'ouvrir Figma.</p>
+      <div class="hero-btns">
+        <a href="#projets" class="btn btn-blue">Voir ce que j'ai fait <span aria-hidden="true">→</span></a>
+        <a href="#ecrire" class="btn btn-line">On en parle</a>
+      </div>
+    </div>
+    <figure class="arch">
+      <div class="arch-frame">
+        <img src="img/odo40.webp" alt="Capture du site ODO40" class="on">
+        <img src="img/habia.webp" alt="Capture du site Habia">
+        <img src="img/ardoa.webp" alt="Capture du site Ardoa">
+        <img src="img/hegoaize.webp" alt="Capture du site Hegoaize">
+        <img src="img/itsaslur.webp" alt="Capture du site Itsaslur">
+      </div>
+      <figcaption>À l'écran, <span class="arch-name">ODO40</span></figcaption>
+    </figure>
   </section>
 
-  <section class="block">
-    <p class="side">D'où je viens</p>
+  <div class="facts">
+    <div class="wrap facts-in">
+      <span>Basé à Anglet (64)</span>
+      <span>IUT de Bayonne, parcours IAMSI</span>
+      <span>Anglais B1</span>
+      <span>Permis B</span>
+    </div>
+  </div>
 
-    <div class="road">
-      <p><span class="when">2016</span>J'ai commencé par un bac pro en électricité.</p>
-      <p><span class="when">2019</span>Puis un BTS en électronique au lycée Borda, à Dax.</p>
-      <p><span class="when">2023</span>Premier stage dans le web chez La Petite Sœur. En août, un mois de piscine à l'école 42 d'Angoulême, en C du matin au soir. C'est là que j'ai appris à chercher seul.</p>
-      <p><span class="when">2023</span>Neuf mois de formation intégrateur web chez OpenClassrooms.</p>
-      <p><span class="when">2024</span>Un été comme technicien de maintenance au camping Lous Seurrots. Rien à voir avec le code, mais chaque jour une panne différente à régler.</p>
-      <p><span class="when">2024</span>Rentrée en BUT Informatique à l'IUT de Bayonne, parcours IAMSI.</p>
-      <p><span class="when now">2027</span>Le stage de fin d'études. C'est là que vous intervenez.</p>
+  <section id="projets" class="wrap section">
+    <div class="section-head">
+      <h2>Ce que <em>j'ai fait</em></h2>
+      <p>Il y a des vrais projets et des entreprises que j'ai inventées pour m'entraîner. Hegoaize, Itsaslur, Ardoa et Habia n'existent pas, mais chacune a son propre style, et c'est tout l'intérêt.</p>
+    </div>
+
+    <article class="proj reveal">
+      <span class="num">01</span>
+      <a href="https://odo-40.vercel.app/" target="_blank" rel="noopener" class="proj-img"><img src="img/odo40.webp" alt="Accueil du site ODO40" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Vraie association · 2023, refait en 2026</p>
+        <h3>ODO40</h3>
+        <p>Le site d'une asso landaise qui protégeait les libellules. Je l'ai livré en 2023, puis je l'ai repris de zéro cette année avec des illustrations dessinées pour lui.</p>
+        <a href="https://odo-40.vercel.app/" target="_blank" rel="noopener" class="more">Voir le site <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">02</span>
+      <a href="https://institutionnel-habia.vercel.app/" target="_blank" rel="noopener" class="proj-img"><img src="img/habia.webp" alt="Accueil du site Habia" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Entreprise inventée · Bayonne</p>
+        <h3>Habia</h3>
+        <p>Une asso médico-sociale qui accompagne les personnes en situation de handicap. Celui-là je l'ai pensé lisible avant tout, avec un mode confort de lecture.</p>
+        <a href="https://institutionnel-habia.vercel.app/" target="_blank" rel="noopener" class="more">Voir le site <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">03</span>
+      <a href="https://demo-ardoa.vercel.app/" target="_blank" rel="noopener" class="proj-img"><img src="img/ardoa.webp" alt="Accueil du site Ardoa" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Entreprise inventée · Biarritz</p>
+        <h3>Ardoa</h3>
+        <p>Une cave à manger. Je voulais qu'on ait l'impression de feuilleter un magazine, avec un sommaire et la carte du jour.</p>
+        <a href="https://demo-ardoa.vercel.app/" target="_blank" rel="noopener" class="more">Voir le site <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">04</span>
+      <a href="https://demo-hegoaize.vercel.app/" target="_blank" rel="noopener" class="proj-img"><img src="img/hegoaize.webp" alt="Accueil du site Hegoaize" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Entreprise inventée · Anglet</p>
+        <h3>Hegoaize Surf Eskola</h3>
+        <p>Une école de surf à la Chambre d'Amour. Un coucher de soleil en ouverture et la réservation des cours en ligne.</p>
+        <a href="https://demo-hegoaize.vercel.app/" target="_blank" rel="noopener" class="more">Voir le site <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">05</span>
+      <a href="https://demo-itsaslur.vercel.app/" target="_blank" rel="noopener" class="proj-img"><img src="img/itsaslur.webp" alt="Accueil du site Itsaslur Plomberie" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Entreprise inventée · Côte basque</p>
+        <h3>Itsaslur Plomberie</h3>
+        <p>Un plombier, donc un site qui va droit au but. Jaune, en gros, comme un panneau de chantier, avec un bouton urgence qu'on ne peut pas rater.</p>
+        <a href="https://demo-itsaslur.vercel.app/" target="_blank" rel="noopener" class="more">Voir le site <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">06</span>
+      <a href="https://github.com/Briceseg40/AgendSup" target="_blank" rel="noopener" class="proj-img"><img src="img/agendsup.webp" alt="L'agenda d'une classe dans AgendSup" loading="lazy"></a>
+      <div class="proj-txt">
+        <p class="tag">Projet d'équipe à l'IUT · 2025</p>
+        <h3>AgendSup</h3>
+        <p>L'agenda partagé d'une promo. Les délégués publient les devoirs et les étudiants s'organisent des révisions. J'ai fait l'identité visuelle, la mascotte AgendBoy et une bonne partie des écrans.</p>
+        <a href="https://github.com/Briceseg40/AgendSup" target="_blank" rel="noopener" class="more">Voir le code <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <span class="num">07</span>
+      <div class="proj-img"><img src="img/greenfrigo.webp" alt="Écrans de l'appli GreenFrigo" loading="lazy"></div>
+      <div class="proj-txt">
+        <p class="tag">Appli Android perso · 2026</p>
+        <h3>GreenFrigo</h3>
+        <p>Pour arrêter de jeter ce qu'on oublie au fond du frigo, surtout en coloc. On scanne ses courses et l'appli prévient avant que ça tourne.</p>
+      </div>
+    </article>
+
+    <div class="extra reveal">
+      <a href="https://www.figma.com/design/YNKnvwiC6Z8WOJLiOtJHFw/La-petite-s%C5%93ur?node-id=0-1&amp;t=FH99whX1tEAifvXW-1" target="_blank" rel="noopener">
+        <span class="tag">Stage 2023</span>
+        <strong>Les maquettes Figma de La Petite Sœur</strong>
+        <span class="arrow">→</span>
+      </a>
+      <a href="https://github.com/Briceseg40?tab=repositories" target="_blank" rel="noopener">
+        <span class="tag">Tout le reste</span>
+        <strong>Mes dépôts sur GitHub, même les moins jolis</strong>
+        <span class="arrow">→</span>
+      </a>
     </div>
   </section>
 
-  <section class="block">
-    <p class="side">Avec quoi</p>
-    <p class="tools">
-      Au quotidien c'est du <b>JavaScript</b>, et de plus en plus du <b>TypeScript</b> avec <b>React</b> et <b>Next.js</b>.
-      Je maquette sur <b>Figma</b> avant de coder.
-      À l'IUT on m'a fait faire du <b>PHP</b>, du <b>Laravel</b>, du <b>Java</b>, du <b>Python</b> et du <b>SQL</b>.
-      Mes sites tournent sur <b>Vercel</b>.
-    </p>
-    <p class="tools small">Anglais B1, permis B. Hors écran je surfe et je joue au volley. Il y a aussi la boxe, et dix ans de trompette au conservatoire.</p>
+  <section id="parcours" class="band">
+    <div class="wrap section">
+      <div class="section-head">
+        <h2>Mon <em>parcours</em></h2>
+        <p>Pas tout droit. J'ai commencé par l'électricité, je suis passé par l'électronique, puis le code m'a rattrapé.</p>
+      </div>
+
+      <ol class="road">
+        <li class="reveal"><span class="year">2024</span><div><strong>BUT Informatique</strong><span>IUT de Bayonne, parcours IAMSI. J'y suis en 3e année.</span></div></li>
+        <li class="reveal"><span class="year">2024</span><div><strong>Technicien de maintenance</strong><span>Un été au camping Lous Seurrots. Rien à voir avec le code, mais chaque jour une panne différente.</span></div></li>
+        <li class="reveal"><span class="year">2023</span><div><strong>Intégrateur web chez OpenClassrooms</strong><span>Neuf mois de formation, et mes premiers vrais projets en HTML, CSS et JavaScript.</span></div></li>
+        <li class="reveal"><span class="year">2023</span><div><strong>La Piscine de l'école 42</strong><span>Un mois de C à Angoulême, du matin au soir. C'est là que j'ai appris à chercher seul.</span></div></li>
+        <li class="reveal"><span class="year">2023</span><div><strong>Stage chez La Petite Sœur</strong><span>Mon premier pas dans le web, avec une dizaine de maquettes Figma.</span></div></li>
+        <li class="reveal"><span class="year">2019</span><div><strong>BTS Systèmes numériques</strong><span>Lycée Borda, Dax.</span></div></li>
+        <li class="reveal"><span class="year">2016</span><div><strong>Bac pro MELEEC</strong><span>Électricité et environnements connectés.</span></div></li>
+      </ol>
+    </div>
   </section>
 
-  <footer id="ecrire" class="end">
-    <p class="side">Pour m'écrire</p>
-    <a class="mail" href="mailto:brice.seguret@gmail.com">brice.seguret<wbr>@gmail.com</a>
-    <p class="links">
-      <a href="https://www.linkedin.com/in/brice-seguret/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/Briceseg40" target="_blank" rel="noopener">GitHub</a>
-      <a href="CV_Brice_Seguret.pdf" download>CV en PDF</a>
-    </p>
-  </footer>
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>Mes <em>outils</em></h2>
+      <p>Au quotidien c'est JavaScript, et de plus en plus TypeScript avec Next.js. Le reste, je l'ai appris à l'IUT ou sur le tas. Hors écran je surfe et je joue au volley. Il y a aussi la boxe, et dix ans de trompette au conservatoire.</p>
+    </div>
+    <ul class="chips">
+      <li>Next.js</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML et CSS</li><li>Tailwind</li><li>Figma</li><li>Git</li><li>PHP</li><li>Laravel</li><li>SQL</li><li>Java</li><li>Python</li><li>Supabase</li><li>Vercel</li>
+    </ul>
+  </section>
+
+  <section id="ecrire" class="wrap">
+    <div class="contact reveal">
+      <p class="kicker">Pour m'écrire</p>
+      <h2>Un stage à <em>proposer</em> ?</h2>
+      <a href="mailto:brice.seguret@gmail.com" class="mail">brice.seguret@gmail.com <span>→</span></a>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/brice-seguret/" target="_blank" rel="noopener" class="btn btn-line">LinkedIn</a>
+        <a href="https://github.com/Briceseg40" target="_blank" rel="noopener" class="btn btn-line">GitHub</a>
+        <a href="CV_Brice_Seguret.pdf" download class="btn btn-line">Mon CV en PDF</a>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<script src="script.js?v=3"></script>
+<footer class="foot wrap">
+  <span>Brice Séguret, Anglet</span>
+  <span>Fait à la main, sans framework</span>
+</footer>
+
+<script src="script.js?v=4"></script>
 </body>
 </html>
